@@ -1,0 +1,244 @@
+body{
+    margin: 0px;
+    background-color: white;
+}
+.container{
+    width: 600px;
+    height: 2000px;
+    background-color: rgb(1, 241, 1);
+    margin: 0px auto;
+}
+.navbar{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 30px 30px;
+    background-color: rgb(57, 189, 57);
+}
+.logo{
+    margin: 10px;
+}
+.navbar img{
+    width: 120px;
+    height: auto;
+}
+.cta-btn{
+    background: transparent;
+    padding: 6px 12px;
+    text-decoration: none;
+    color: black;
+}
+.banner{
+    /* width: 600px; */
+    height: 250px;
+    background-color:  rgb(57, 189, 57);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 30px;
+    margin-bottom: 0px;
+}
+.top{
+    /* height: 300px; */
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.banner-left{
+    width: 60%;
+}
+.banner-left h1{
+    font-size: 30px;
+    text-align: left;
+    color: black;
+}
+.banner-left .cta-btn{
+    border: none;
+    background-color: rgb(18, 18, 18);
+    color: rgb(245, 243, 243);
+    border-radius: 30px;
+    padding: 15px 20px;
+}
+.banner-left .cta-btn:hover{
+    background-color: rgb(240, 241, 240);
+    color: rgb(27, 15, 15);
+}
+.banner-right{
+    width: 40%;
+}
+.banner-right img{
+    width: 200px;
+    
+}
+.footer-strip{
+background-color:  rgb(57, 189, 57);
+margin: 0px;
+text-align: center;
+height: 40px;
+margin-top: 0px;
+unicode-bidi: normal;
+}
+
+.offer {
+    height: 200px;
+    background-color: rgb(202, 232, 202);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 50px 25px;
+    margin-top: 0px;
+}
+.offer-text {
+    width: 60%;
+
+}
+.offer-text h1 {
+    font-size: 30px;
+    margin: 0;
+    text-align: center;
+    color:black
+}
+.offer-text h3 {
+    color: rgb(57, 189, 57);
+    margin: 10px 0;
+    text-align: center;
+}
+.offer-text p{
+    text-align: center;
+}
+.offer-text span {
+    color: red;
+    font-weight: bold;
+}
+.offer-btn {
+    display: inline-block;
+    margin-top: 15px;
+    background: rgb(57, 189, 57);
+    color: rgb(29, 27, 27);
+    padding: 10px 20px;
+    text-decoration: none;
+    border-radius: 20px;
+    
+}
+.offer-btn:hover{
+    background-color:  rgb(57, 189, 57);;
+    color: rgb(248, 251, 248);
+}
+.offer-img {
+    width: 40%;
+    text-align: right;
+}
+.offer-img img {
+    width: 200px;
+}
+.cart {
+    padding: 30px 25px;
+    background-color: #fff;
+    height: 340px;
+}
+.cart-item {
+    display: flex;
+    justify-content: space-between;
+    gap: 30px;
+    padding: 12px 0;
+   
+}
+.checkout {
+    text-align: center;
+    margin-top: 50px;
+}
+.checkout-btn {
+    background: rgb(57, 189, 57);
+    color: white;
+    padding: 12px 25px;
+    text-decoration: none;
+    border-radius: 25px;
+}
+.checkout-btn:hover{
+    background: rgb(57, 189, 57);
+    color:black;
+
+}
+.product{
+    height: 400px;
+    background-color: #fff;
+    text-align: center;
+    padding: 40px 20px;
+}
+.product-container{
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    padding: 20px, 0px;
+    margin-top: 20px;
+    gap: 30px;
+}
+.card{
+    width: 30%;
+    padding: 15px;
+    border-radius: 10px;
+}
+.card:hover {
+    transform: translateY(-5px);
+}
+.card img{
+    width: 150px;
+}
+.card h3{
+    margin: 10px 0 5px;
+}
+.card p{
+    color: rgb(57, 189, 57);
+    font-weight: bold;
+}
+.footer{
+    text-align: center;   
+    padding: 40px 20px;
+    background-color: white;
+}
+.footer-img{
+    width: 500px;
+}
+.footer-text{
+    font-size: 50px;
+    margin: 20px 0;
+    color: black;
+}
+.footer-btn{
+    display: inline-block;
+    margin: 30px;
+    background: rgb(57, 189, 57);
+    color: white;
+    padding: 10px 20px;
+    text-decoration: none;
+    border-radius: 20px;
+}
+.footer-btn:hover{
+background: rgb(57, 189, 57);
+color:black;
+}
+.copyright{
+    font-size: 20px;
+    color: black;
+    margin: 20px auto;
+}
+.icons{
+    margin-top: 10px;
+    text-align: center;
+    /* display: contents;
+    justify-content: center;
+    align-items: center;
+    gap: 20px; */
+}
+.icons i{
+    font-size: 18px;
+    margin: 10px;
+    color: black;
+}
+.icons i:hover {
+    color: rgb(57, 189, 57);
+}
+.bottom-content{
+    height: 50px;
+    background-color: rgb(57, 189, 57);
+}
